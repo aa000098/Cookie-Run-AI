@@ -1,0 +1,24 @@
+# 가상환경 / 파이썬 캐시
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 학습 데이터 (녹화 영상, 프레임 캐시) - 용량이 크고 직접 플레이 기록
+recordings/
+cache/
+*.mp4
+*.npz
+*.npy
+
+# 실행 기록 / 분석용 그림 / 예전 버전
+logs/
+debug/
+deprecated/
+
+# 학습된 모델 (데이터로 다시 만들 수 있음, 수 MB 바이너리)
+models/
+*.pt
+
+# 백업 파일
+*.bak
