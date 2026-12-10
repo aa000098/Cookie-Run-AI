@@ -1,0 +1,8 @@
+mss
+opencv-python
+numpy
+pywin32
+winocr
+dxcam
+# Install torch (CPU build) separately:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
